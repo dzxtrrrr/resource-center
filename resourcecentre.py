@@ -126,3 +126,20 @@ def display_counts():
     laptop_count = sum(1 for i in l if i[2] == "Yes")
     print(f"Available Digital Cameras: {camera_count}")
     print(f"Available Laptops: {laptop_count}")
+def go():
+    choice = menu()
+    while choice != 0:
+        if choice == 1:
+            add_item()
+        elif choice == 2:
+            display_items()
+        elif choice == 3:
+            loan_item()
+        elif choice == 4:
+            return_item()
+        elif choice == 5:
+            display_counts()
+        else:
+            print("Invalid choice.")
+            choice = menu()
+    print("Good bye.")
